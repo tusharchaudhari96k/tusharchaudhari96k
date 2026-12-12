@@ -1,4 +1,4 @@
-## Hi there 👋,I am Tushar Chaudhari
+## Hi 👋,I am Tushar Chaudhari
 - 🌱 I’m currently learning : Java Full Stack
 - 📫 How to reach me: tusharchaudhari96k@gmail.com
 ## 🌐 Socials:
